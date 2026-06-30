@@ -1,0 +1,250 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f8fd;
+  color: #1e293b;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* ================= NAVBAR ================= */
+
+nav {
+  background: white;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 18px 40px;
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+nav ul {
+  display: flex;
+  list-style: none;
+  gap: 20px;
+}
+
+nav ul li {
+  padding: 8px 15px;
+  border-radius: 8px;
+  transition: .3s;
+  cursor: pointer;
+}
+
+nav ul li:hover {
+  background: #0ea5e9;
+  color: white;
+}
+
+/* ================= HERO ================= */
+
+.heroSection {
+  width: 90%;
+  height: 45vh;
+  margin: 40px auto;
+  background: white;
+  border-radius: 18px;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+
+  box-shadow: 0 10px 30px rgba(0,0,0,.08);
+}
+
+/* ================= TITLE ================= */
+
+h1 {
+  margin: 35px 0;
+  color: #0f172a;
+  font-size: 40px;
+}
+
+/* ================= GRID ================= */
+
+.doctorContainer {
+
+  width: 90%;
+  margin: auto;
+
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+  gap: 30px;
+
+  padding-bottom: 40px;
+
+}
+
+/* ================= CARD ================= */
+
+.doctorCard {
+
+  background: white;
+  border-radius: 18px;
+
+  overflow: hidden;
+
+  box-shadow: 0 10px 25px rgba(0,0,0,.08);
+
+  transition: .35s;
+
+}
+
+.doctorCard:hover {
+
+  transform: translateY(-8px);
+
+  box-shadow: 0 18px 40px rgba(0,0,0,.15);
+
+}
+
+/* ================= IMAGE ================= */
+
+.doctorCard img {
+
+  width: 180px;
+  height: 180px;
+
+  border-radius: 40%;
+
+  object-fit: cover;
+  object-position: top;
+
+  display: block;
+
+  margin: 25px auto 15px;
+
+  border: 5px solid #e2e8f0;
+
+}
+
+/* ================= INFO ================= */
+
+.doctorCardInfo {
+
+  padding: 20px;
+
+}
+
+.doctorCardInfo h2 {
+
+  text-align: center;
+
+  margin-bottom: 18px;
+
+  color: #0f172a;
+
+  font-size: 24px;
+
+}
+
+/* Common Styling */
+
+.doctorCardInfo p {
+
+  margin: 12px 0;
+
+  font-size: 16px;
+
+}
+
+/* Specialization */
+
+.doctorCard p:first-of-type {
+
+  color: #2563eb;
+
+  font-weight: 600;
+
+}
+
+/* Rating */
+
+.doctorCard p:nth-of-type(2) {
+
+  color: #f59e0b;
+
+  font-weight: bold;
+
+}
+
+/* Fee */
+
+.doctorCard p:nth-of-type(3) {
+
+  display: inline-block;
+
+  background: #dcfce7;
+
+  color: #15803d;
+
+  padding: 8px 14px;
+
+  border-radius: 25px;
+
+  font-weight: bold;
+
+}
+
+/* Availability */
+
+.doctorCard p:nth-of-type(4) {
+
+  display: inline-block;
+
+  background: #dbeafe;
+
+  color: #1d4ed8;
+
+  padding: 8px 15px;
+
+  border-radius: 25px;
+
+  font-weight: bold;
+
+  margin-left: 10px;
+
+}
+
+/* Experience */
+
+.doctorCard p:nth-of-type(5) {
+
+  color: #64748b;
+
+  font-weight: 600;
+
+  margin-top: 18px;
+
+  border-top: 1px solid #e2e8f0;
+
+  padding-top: 15px;
+
+}
+
+.bookBtn{
+    width:100%;
+    margin-top:20px;
+    padding:12px;
+    border:none;
+    border-radius:10px;
+    background:#2563eb;
+    color:white;
+    font-size:16px;
+    font-weight:600;
+    cursor:pointer;
+    transition:.3s;
+}
+
+.bookBtn:hover{
+    background:#1d4ed8;
+}
