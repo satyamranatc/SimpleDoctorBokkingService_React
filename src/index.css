@@ -248,3 +248,128 @@ h1 {
 .bookBtn:hover{
     background:#1d4ed8;
 }
+
+.book-container {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.book-card {
+  width: 420px;
+  background: white;
+  border-radius: 18px;
+  padding: 30px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  transition: 0.3s;
+}
+
+.book-card:hover {
+  transform: translateY(-5px);
+}
+
+.book-card h1 {
+  color: #1e88e5;
+  margin-bottom: 20px;
+}
+
+.book-card img {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #1e88e5;
+  margin-bottom: 20px;
+}
+
+.book-card h2 {
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.info {
+  text-align: left;
+  margin-top: 20px;
+}
+
+.info p {
+  font-size: 17px;
+  margin: 12px 0;
+  padding: 10px;
+  background: #f5f8ff;
+  border-radius: 8px;
+}
+
+.info strong {
+  color: #1e88e5;
+}
+
+.book-btn {
+  margin-top: 25px;
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  background: #1e88e5;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.book-btn:hover {
+  background: #1565c0;
+}
+
+#AdminForm {
+  width: 450px;
+  margin: 30px auto;
+  background: white;
+  padding: 25px;
+  border-radius: 8px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+#AdminForm form div {
+  margin-bottom: 18px;
+}
+
+#AdminForm p {
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #444;
+}
+
+#AdminForm input,
+#AdminForm select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+  box-sizing: border-box;
+}
+
+#AdminForm input:focus,
+#AdminForm select:focus {
+  outline: none;
+  border-color: #4CAF50;
+}
+
+#AdminForm button {
+  width: 100%;
+  padding: 12px;
+  background: #05b39f;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  cursor: pointer;
+}
+
+#AdminForm button:hover {
+  background: #00b7ff;
+}
